@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shipments>
+  <shipment>
+    <orderId>O2001</orderId>
+    <shippedDate>2026-08-25</shippedDate>
+    <expectedDelivery>2026-08-28</expectedDelivery>
+    <deliveredDate>2026-08-27</deliveredDate>
+    <status>Delivered</status>
+  </shipment>
+  <shipment>
+    <orderId>O2002</orderId>
+    <shippedDate>2026-08-27</shippedDate>
+    <expectedDelivery>2026-08-29</expectedDelivery>
+    <deliveredDate>2026-08-30</deliveredDate>
+    <status>Delayed</status>
+  </shipment>
+</shipments>

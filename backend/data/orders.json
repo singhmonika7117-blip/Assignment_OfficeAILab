@@ -1,0 +1,23 @@
+{
+  "orders": [
+    {
+      "orderId": "O2001",
+      "orderDate": "2026-08-24",
+      "customer": "Ananya",
+      "currency": "USD",
+      "items": [
+        {"productId": "P101", "quantity": 1, "price": 800},
+        {"productId": "P104", "quantity": 1, "price": 60}
+      ]
+    },
+    {
+      "orderId": "O2002",
+      "orderDate": "2026-08-26",
+      "customer": "Vihaan",
+      "currency": "USD",
+      "items": [
+        {"productId": "P102", "quantity": 2, "price": 120}
+      ]
+    }
+  ]
+}
